@@ -3,51 +3,127 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css">
     <title>Portafolio Web - Cinthia Anaya</title>
-    
 </head>
 <body>
-<header>
+<header> 
+    <div class="container">   
 <nav>
         <ul>
-            <li>Inicio</li>
-            <li>Sobre mí</li>
-            <li>Habilidades</li>
-            <li>Proyectos</li>
-            <li>Contacto</li>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#about">Sobre mí</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
         </ul>
 </nav>
+</div> 
 </header>
+
 <main>
-    <section>
-        <h1>CINTHIA KAREN ANAYA MUÑOZ</h1>
-        <h2>Ingeniera de Sistemas</h2>
-        <img src="img/foto.png" alt="Fotografía de Cinthia Anaya">
+    <section class="hero">
+        <div class="container">
+            <div class="hero-texto">
+                <h1>Hola, soy Cinthia Anayaa</h1>
+                <h2>Ingeniera de Sistemas y Desarrolladora Web</h2>
+                <p>Especializada en Gestión de Servicios TI y actualmente ampliando mi experiencia hacia el Desarrollo Web Frontend.</p>
+                <a href="cv.pdf" class="btn">Decargar CV</a>
+                <a href="#proyectos" class="btn">Ver Proyectos</a>
+            </div>
+            <div class="hero-imagen">
+                <img src="img/foto.png" alt="Fotografía de Cinthia Anaya">
+        </div>
+        </div>
     </section>
-    <section>
-        <h2>Descripción</h2>
-        <p class="descripcion">
-        Ingeniera de Sistemas con más de 10 años de experiencia en gestión de servicios TI, soporte especializado, coordinación de proyectos tecnológicos y fortalecimiento de plataformas de información. Certificada en ITIL Foundations y Scrum Foundation, con experiencia en gestión de incidentes, seguimiento de cambios, soporte funcional, administración de accesos, elaboración de reportes operativos y análisis de información para la toma de decisiones.
-        Experiencia en coordinación con usuarios, gestión de requerimientos, capacitación, modelamiento de procesos (BPMN), mejora continua y monitoreo de servicios tecnológicos. Con conocimientos en SQL Server, Power BI, Microsoft Project y gestión de plataformas tecnológicas.
-        </p>
+    <section id="presentacion" class="about">
+        <div class="container">
+        <div class="foto">
+            <img src="img/titulo.jpg" alt="Fotografía de Cinthia Anaya">
+        </div>
+        <div class="me">
+            <h2>Sobre mí</h2>
+            <p class="descripcion">
+            Tengo más de 10 años de experiencia en gestión de servicios TI, soporte especializado, coordinación de proyectos tecnológicos y fortalecimiento de plataformas de información. Certificada en ITIL Foundations y Scrum Foundation, con experiencia en gestión de incidentes, seguimiento de cambios, soporte funcional, administración de accesos, elaboración de reportes operativos y análisis de información para la toma de decisiones.
+            Experiencia en coordinación con usuarios, gestión de requerimientos, capacitación, modelamiento de procesos (BPMN), mejora continua y monitoreo de servicios tecnológicos. Con conocimientos en SQL Server, Power BI, Microsoft Project y gestión de plataformas tecnológicas.
+            Tambien apasionada por el desarrollo de software, la mejora continua y la tecnología.
+            </p>
+            <div id="indicadores" class="indicadores">
+                <div id="indicador1" class="indicador1">+10<br>años de experiencia</div>
+                <div id="indicador2" class="indicador2">+20<br>Proyectos Tecnológicos</div>
+                <div id="indicador3" class="indicador3">ITIL<br>Scrum</div>
+            </div>
+        </div>
+        </div>
     </section>
-    <section>
+    <section id="habilidades" class="habilidades">
+        <div class="container">
         <h2>Habilidades</h2>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>PHP</li>
-            <li>Java</li>
-            <li>bootstrap</li>
-            <li>JavaScript</li>
+        <ul class="skills-list">
+            <li><img  src="img/html5.webp" alt="Fotografía de Cinthia Anaya"> HTML <span>Estructura Web</span></li>
+            <li><img  src="img/css.webp" alt="Fotografía de Cinthia Anaya"> CSS<span>Diseño Responsivo</span></li>
+            <li><img  src="img/php.webp" alt="Fotografía de Cinthia Anaya"> PHP<span>Desarrollo Backend</span></li>
+            <li><img  src="img/java.png" alt="Fotografía de Cinthia Anaya"> Java<span>aplicaciones de servidor web (backend)</span></li>
+            <li><img  src="img/pwbi.webp" alt="Fotografía de Cinthia Anaya"> Power BI<span>Informes y paneles por API REST</span></li>
+            <li><img  src="img/git.png" alt="Fotografía de Cinthia Anaya"> Git<span>Registro de cambios y versiones</span></li>
+            <li><img  src="img/github.svg" alt="Fotografía de Cinthia Anaya"> GitHub<span>Colaboración en equipo</span></li>
+            <li><img  src="img/boostrap.png" alt="Fotografía de Cinthia Anaya"> Bootstrap<span>Diseño Responsivo</span></li>
+            <li><img  src="img/js.png" alt="Fotografía de Cinthia Anaya"> JavaScript<span>Interactividad</span></li>
         </ul>
+        </div>
     </section>
     
-    <section>
-        <h2>Proyectos</h2>
-        <p>Proximamente...</p>
+    <section id="proyectos" class="proyectos">
+        <div class="container">
+            <h2>Mis Proyectos</h2>
+            <div class="proyectos-grid">
+                <div class="proyecto-item">
+                    <img src="img/amigo-secreto.png" alt="Proyecto 1">
+                    <h3>Tú amigo secreto</h3>
+                    <p>Aplicación web para encontrar un amigo secreto</p>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                    <div class="enlaces">
+                        <a  class="btn" href="https://secin.github.io/Tu-amigo-secreto/">Ver Proyecto</a>
+                        <a  class="btn" href="https://github.com/secin/Tu-amigo-secreto">Ver Código</a>
+                    </div>
+                </div>
+                <div class="proyecto-item">
+                    <img src="img/amigo-secreto.png" alt="Proyecto 1">
+                    <h3>Tú amigo secreto</h3>
+                    <p>Aplicación web para encontrar un amigo secreto</p>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                    <div class="enlaces">
+                        <a  class="btn" href="https://secin.github.io/Tu-amigo-secreto/">Ver Proyecto</a>
+                        <a  class="btn" href="https://github.com/secin/Tu-amigo-secreto">Ver Código</a>
+                    </div>
+                </div>
+                <div class="proyecto-item">
+                    <img src="img/amigo-secreto.png" alt="Proyecto 1">
+                    <h3>Tú amigo secreto</h3>
+                    <p>Aplicación web para encontrar un amigo secreto</p>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                    <div class="enlaces">
+                        <a  class="btn" href="https://secin.github.io/Tu-amigo-secreto/">Ver Proyecto</a>
+                        <a  class="btn" href="https://github.com/secin/Tu-amigo-secreto">Ver Código</a>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
-    <section>
+    <section id="contacto" class="contacto">
+        <div class="container">
         <h2>Contáctame</h2>
         <form>
 
@@ -61,16 +137,18 @@
 
             <label for="mensaje">Mensaje</label>
 
-            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensajes"></textarea>
+            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje"></textarea>
 
-            <button type="submit">Enviar</button>
+            <button id="boton" type="submit">Enviar</button>
 
         </form>
+        </div>
     </section>
 
 
 
 </main>
+
 <footer>
 <p>
     © 2026 Cinthia Karen Anaya Muñoz

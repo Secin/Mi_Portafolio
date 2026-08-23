@@ -1,0 +1,377 @@
+:root{
+
+    --color-principal:#6C63FF;
+
+    --color-secundario:#5A52D5;
+
+    --color-fondo:#f4f4f4;
+
+    --color-blanco:#FFFFFF;
+
+    --color-texto:#2D2D2D;
+
+    --color-gris:#777777;
+
+    --color-amarillo:#E0E416;
+
+}
+
+/* ===== ESTILOS GENERALES ===== */
+
+body{
+    background-color:/* #f4f4f4;*/var(--color-fondo);
+    color: var(--color-texto);
+    font-family:Roboto, sans-serif;
+    font-size: 16px;
+    padding: 60px;
+}
+
+.hero .container{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:40px;
+    
+}
+
+.hero .container .hero-texto{
+    text-align:left;
+    flex:3;
+}
+
+.hero-texto h1{
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+   text-align: left;
+}
+
+.hero .container .hero-texto p{
+    font-size: 1.2rem;
+    line-height: 1.5;
+    max-width: 70%
+}
+
+
+.btn{
+    display:inline-block;
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background-color: var(--color-secundario);
+}
+
+.hero-imagen img{
+    flex:1;
+    justify-content:center;
+    max-width: 250px;
+    width: 100%;
+    border-radius: 50%;
+
+}
+
+
+
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+/* ===== HEADER ===== */
+
+
+/* ===== MENÚ ===== */
+
+a{
+    text-decoration: none;
+    color: var(--color-blanco);   
+    text-decoration: none;
+}
+
+header{
+    background-color: var(--color-secundario);
+    padding: 5px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav ul{
+    display: flex;
+    justify-content:left;
+    margin-top: 20px;
+   
+    list-style: none;
+    gap:30px;
+    /*padding:15px;*/
+    text-decoration:none;
+    justify-content: space-around;
+    
+
+}
+
+
+nav li a:hover{
+    color:var(--color-amarillo);
+    font-weight: bold;
+}
+
+/* ===== PRESENTACIÓN ===== */
+
+section{
+    text-align: center;
+    padding: 25px;
+    margin: 25px;
+    background-color: var(--color-blanco);
+    
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.about .container{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:40px;
+
+}
+
+.about img{
+    flex:1;
+    object-fit:cover;
+    border-radius:50%;
+    max-width: 300px;
+}
+
+.me{
+    display:flex;
+    flex:1; /*"Ocupa todo el espacio restante."*/
+    flex-direction:column;
+    justify-content:center;
+}
+
+.me p{
+    text-align: justify;
+    line-height:1.7;
+}
+
+.indicadores{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:40px;
+}
+
+.indicador1, .indicador2, .indicador3{
+    color:var(--color-principal);
+    font-weight: 600;
+    padding:20px;
+    border-radius:5px;
+    font-weight:bold;
+    text-align:center;
+}
+
+
+h1{
+   text-align: center;
+}
+
+.habilidades ul{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    list-style:none;
+    padding:0;
+}
+
+.habilidades ul li{
+    background-color:var(--color-blanco);
+    color:var(--color-texto);
+    padding:10px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+/* SECCION MIS PROYECTOS */
+
+.proyectos-grid{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+
+.proyecto-item img{
+
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:12px 12px 0 0;
+}
+
+
+.enlaces{
+
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:20px;
+
+}
+
+.proyecto-item ul{
+
+    display:flex;
+    gap:10px;
+    justify-content:center;
+    flex-wrap:wrap;
+    list-style:none;
+    padding:15px;
+    
+}
+
+.proyecto-item ul li{
+
+     background:#cfa0e5;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:.9rem;
+
+}
+
+.proyecto-item:hover{
+
+    transform:translateY(-10px);
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+}
+
+
+
+
+
+/* ===== SECCIONES ===== */
+
+.skills-list{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    list-style:none;
+    padding:0;
+    
+}
+
+.skills-list li{
+    background-color:var(--color-blanco);
+    color:var(--color-texto);
+    padding:10px;
+    border:var(--color-gris) solid 0.5px;
+    border-radius:8px;
+    font-weight:bold;
+    text-align:center;
+    width: 120px;
+    height: 120px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+
+.skills-list span{
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+
+.skills-list img{
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: var(--color-principal);
+    width: 30px;
+    height: 30px;
+
+}
+.skills-list li:hover{
+    color:var(--color-secundario);
+    transform: translateY(-8px) scale(1.03);
+    border:1px solid var(--color-secundario);
+    box-shadow: 0 5px 4px rgba(0, 0, 0, 0.1); /*Brinda la sombra al elemento*/
+    transform: scale(1.1); /* Aumenta el tamaño un 10% (puedes ajustar este número a tu gusto) */
+}
+
+
+.contacto{
+    padding:20px;
+}
+
+.contacto form{
+    display:flex;
+    flex-direction:column;
+    width:400px;
+    margin:auto;
+}
+
+.contacto label{
+    margin-top:15px;
+}
+
+.contacto input,
+.contacto textarea{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background-color: var(--color-principal);
+    color:white;
+    border:none;
+    padding:12px;
+    margin-top:20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+button:hover{
+    background-color: var(--color-secundario);
+}
+
+footer{
+    text-align: center;
+}
+
+body{
+   
+}
+
+#proyectos .proyectos-grid{
+    display:flex !important;
+    flex-wrap:wrap !important;
+    justify-content:center !important;
+    gap:30px !important;
+    
+}
+
+#proyectos .proyecto-item{
+    width:320px !important;
+    background:white;
+    border:2px solid blue;
+     width:320px;
+    border:1px solid #ddd;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+    background:white;
+}
